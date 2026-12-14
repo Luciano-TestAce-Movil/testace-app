@@ -35,5 +35,12 @@ La app móvil está conectada a un backend propio (API REST) y a una base de dat
 #### Profesor -	Lo mismo que el estudiante; en su perfil se lo identifica con un gorrito
 #### Administrador	- Todo lo anterior y acceso al panel de administración
 
+## Descargar y usar la app
+
+- APK: sección **Releases** de este repositorio (`app_debug.apk`).
+- La app se conecta al backend desplegado en
+  https://lucianotestace.pythonanywhere.com/api/ (siempre en línea).
+- Usuarios de prueba: ver README del repositorio del backend.
+
 ##
 ### **[Documentación](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/wiki)**
