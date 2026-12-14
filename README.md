@@ -42,5 +42,15 @@ La app móvil está conectada a un backend propio (API REST) y a una base de dat
   https://lucianotestace.pythonanywhere.com/api/ (siempre en línea).
 - Usuarios de prueba: ver README del repositorio del backend.
 
+## Gestión del proyecto
+
+El proyecto se desarrolló en equipo en la organización del curso. Este repositorio es la copia
+individual para la defensa; la gestión original está en:
+
+- [Issues](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues)
+- [Milestones](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/milestones)
+- [Tablero Kanban](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/projects)
+- [Repositorio original del grupo](https://github.com/2do-anos-Cohorte-2025/TestAce-movil)
+
 ##
 ### **[Documentación](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/wiki)**
