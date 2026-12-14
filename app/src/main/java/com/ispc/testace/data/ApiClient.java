@@ -16,8 +16,8 @@ public class ApiClient {
         if (retrofit == null) {
 
             // String baseUrl = "http://10.0.2.2:8000/"; // Endpoint para los emuladores
-            String baseUrl = "http://192.168.100.21:8000/api/"; // Endpoint para los dispositivo físico
-
+            //String baseUrl = "http://192.168.100.21:8000/api/"; // Endpoint para los dispositivo físico
+            String baseUrl = "https://lucianotestace.pythonanywhere.com/api/"; // Backend desplegado en PythonAnywhere
 
             HttpLoggingInterceptor logging = new HttpLoggingInterceptor();
             logging.setLevel(HttpLoggingInterceptor.Level.BASIC);
